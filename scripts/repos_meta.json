@@ -51,6 +51,12 @@
         "chanzhi-to-joomla",
         "free-api-gateway"
       ]
+    },
+    {
+      "title": "📱 iOS 与移动侧载",
+      "repos": [
+        "reloc-ios-sideload-setup"
+      ]
     }
   ],
   "descriptions": {
@@ -77,6 +83,7 @@
     "python_env_trae": "Trae IDE + JupyterLab Python 环境搭建",
     "dsh-shell-0xC0000135-fix": "0xC0000135 DLL 加载失败排障全记录",
     "ai-video-lab": "本地 AI 视频流水线 + 开放课程套件",
-    "chanzhi-to-joomla": "蝉知 CMS → Joomla 5 迁移工具链"
+    "chanzhi-to-joomla": "蝉知 CMS → Joomla 5 迁移工具链",
+    "reloc-ios-sideload-setup": "Reloc iOS 虚拟定位侧载折腾实录 + 避坑清单 + 本地更新平台脚本"
   }
 }
