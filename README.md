@@ -15,7 +15,7 @@
 
 ## 🔧 正在折腾
 
-- **Ventoy 启动盘标准化模板** —— 公众号 4000+ 阅读那篇文章的配套模板（`green-future-ventoy-usb`）
+- **Ventoy 启动盘标准化模板** —— 公众号《绿启未来 Ventoy 启动 U 盘：一次旧启动盘的结构升级》**5,644 阅读**的配套模板（`green-future-ventoy-usb`）
 - **两台 360T7 组 802.11s Mesh** —— 无线回程 + 同 SSID 无缝漫游 + mihomo 透明代理（`360t7-mesh`）
 - **2009 年 Sony VAIO 复活** —— 4GB 内存跑现代 Linux + AI 编程环境（`old-laptop-revival`）
 - **中文精简 Linux Mint ISO 流水线** —— rootless 构建，22.3 / 19.3 双架构（`mint-lite`）
