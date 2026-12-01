@@ -93,7 +93,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-11-30 14:12 UTC
+> 最后更新：2026-12-01 15:37 UTC
 
 - [reloc-ios-sideload-setup](https://github.com/zseagate/reloc-ios-sideload-setup) 🆕 — Reloc iOS 虚拟定位侧载折腾实录：iloader/SideStore + 本地更新平台（AltStore 兼容源） · 2026-11-30
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
