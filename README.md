@@ -69,6 +69,7 @@
 | [ai-video-lab](https://github.com/zseagate/ai-video-lab) | 本地 AI 视频流水线 + 开放课程套件 |
 | [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) | 蝉知 CMS → Joomla 5 迁移工具链 |
 | [new-api-gateway](https://github.com/zseagate/new-api-gateway) | Local new-api gateway aggregating Numes/OpenRouter/Groq/智谱/NVIDIA/Cloudflare free tiers for OpenCode |
+| [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 天翼AI星辰大模型接入 OpenCode：配置文档 + 一键幂等脚本（无真实Key） |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |
