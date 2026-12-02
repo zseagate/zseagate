@@ -68,7 +68,7 @@
 |---|---|
 | [ai-video-lab](https://github.com/zseagate/ai-video-lab) | 本地 AI 视频流水线 + 开放课程套件 |
 | [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) | 蝉知 CMS → Joomla 5 迁移工具链 |
-| [free-api-gateway](https://github.com/zseagate/free-api-gateway) | Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode |
+| [new-api-gateway](https://github.com/zseagate/new-api-gateway) | Local new-api gateway aggregating Numes/OpenRouter/Groq/智谱/NVIDIA/Cloudflare free tiers for OpenCode |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |
@@ -99,7 +99,7 @@
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
 - [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) 🆕 — 高配安卓机顶盒(Android 7+/9, 如创维 E900V22C) IPTV 一键方案: TiviMate 直播(盒内本地列表+分组规则) + TVBox4.1+ 点播(MacCMS 源), 定… · 2026-11-24
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
-- [free-api-gateway](https://github.com/zseagate/free-api-gateway) 🆕 — Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode · 2026-11-21
+- [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — Local new-api gateway aggregating Numes/OpenRouter/Groq/智谱/NVIDIA/Cloudflare free tiers for OpenCode · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
 - [usb-bench](https://github.com/zseagate/usb-bench) 🆕 — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) 🆕 — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
