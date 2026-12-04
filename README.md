@@ -98,7 +98,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-02 21:12 UTC
+> 最后更新：2026-12-04 00:47 UTC
 
 - [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) 🆕 — 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本（幂等、无真实Key） · 2026-12-02
 - [reloc-ios-sideload-setup](https://github.com/zseagate/reloc-ios-sideload-setup) 🆕 — Reloc iOS 虚拟定位侧载折腾实录：iloader/SideStore + 本地更新平台（AltStore 兼容源） · 2026-11-30
@@ -108,8 +108,8 @@
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
 - [usb-bench](https://github.com/zseagate/usb-bench) 🆕 — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
-- [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) 🆕 — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
-- [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) 🆕 — 把 Linux Mint 22.3 完整安装到 U 盘：分区、GRUB、中文输入法、OpenCode、Remmina、星火商店与踩坑记录 · 2026-11-02
+- [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
+- [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) — 把 Linux Mint 22.3 完整安装到 U 盘：分区、GRUB、中文输入法、OpenCode、Remmina、星火商店与踩坑记录 · 2026-11-02
 - [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) — Edge / Firefox 书签双向增量合并：脚本 + 踩坑复盘 · 2026-11-01
 - [dsh-shell-0xC0000135-fix](https://github.com/zseagate/dsh-shell-0xC0000135-fix) — 修复 DSH 无头 shell：pwsh 与 python 退出码 0xC0000135（STATUS_DLL_NOT_FOUND）排障全记录与 PATH 修复脚本 · 2026-10-30
 - [ai-video-lab](https://github.com/zseagate/ai-video-lab) — 本地优先的 AI 视频生产实验室 + 开源课程工具包：剧本 → 分镜 → 配音配乐 → 合成 → 质检 的可复现流水线，自带管理台，支持十层提示词与跨镜头一致性锚点，引擎可插拔（本地 Wan / 云… · 2026-10-29
