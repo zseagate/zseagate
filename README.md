@@ -25,13 +25,6 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | 360T7路由器Mesh回程改造记录 |
-| [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本（幂等、无真实Key） |
-| [new-api-gateway](https://github.com/zseagate/new-api-gateway) | Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -59,6 +52,7 @@
 |---|---|
 | [360t7-mesh](https://github.com/zseagate/360t7-mesh) | 两台 360T7 组 Mesh 无线回程 + mihomo TUN 透明代理 |
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
+| [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | 360T7 路由器 Mesh 回程从 2.4G 改 5G 的改造记录（排查+文档同步） |
 
 ### 🪟 Windows / WSL2 与工具
 | 项目 | 说明 |
@@ -75,6 +69,8 @@
 |---|---|
 | [ai-video-lab](https://github.com/zseagate/ai-video-lab) | 本地 AI 视频流水线 + 开放课程套件 |
 | [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) | 蝉知 CMS → Joomla 5 迁移工具链 |
+| [new-api-gateway](https://github.com/zseagate/new-api-gateway) | 本地 new-api 网关：聚合 Numes/OpenRouter/Groq 免费额度供 OpenCode 使用 |
+| [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本 |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |
@@ -99,7 +95,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-05 04:56 UTC
+> 最后更新：2026-12-05 04:58 UTC
 
 - [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) 🆕 — 360T7路由器Mesh回程改造记录 · 2026-12-05
 - [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) 🆕 — 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本（幂等、无真实Key） · 2026-12-02
