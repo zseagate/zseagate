@@ -28,6 +28,7 @@
 ### 🆕 新仓库（待归类）
 | 项目 | 说明 |
 |---|---|
+| [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | 360T7路由器Mesh回程改造记录 |
 | [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本（幂等、无真实Key） |
 | [new-api-gateway](https://github.com/zseagate/new-api-gateway) | Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode |
 
@@ -98,8 +99,9 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-04 00:47 UTC
+> 最后更新：2026-12-05 04:56 UTC
 
+- [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) 🆕 — 360T7路由器Mesh回程改造记录 · 2026-12-05
 - [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) 🆕 — 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本（幂等、无真实Key） · 2026-12-02
 - [reloc-ios-sideload-setup](https://github.com/zseagate/reloc-ios-sideload-setup) 🆕 — Reloc iOS 虚拟定位侧载折腾实录：iloader/SideStore + 本地更新平台（AltStore 兼容源） · 2026-11-30
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
@@ -107,7 +109,7 @@
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — Local new-api gateway aggregating Numes/OpenRouter/Groq free tiers for OpenCode · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
-- [usb-bench](https://github.com/zseagate/usb-bench) 🆕 — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
+- [usb-bench](https://github.com/zseagate/usb-bench) — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
 - [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) — 把 Linux Mint 22.3 完整安装到 U 盘：分区、GRUB、中文输入法、OpenCode、Remmina、星火商店与踩坑记录 · 2026-11-02
 - [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) — Edge / Firefox 书签双向增量合并：脚本 + 踩坑复盘 · 2026-11-01
