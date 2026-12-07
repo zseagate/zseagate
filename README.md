@@ -30,16 +30,11 @@
 
 ## 📂 项目索引
 
-### 🆕 新仓库（待归类）
-
-| 项目 | 说明 |
-| --- | --- |
-| [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 |
-
 ### 🖥️ 旧物改造 / 系统精简
 
 | 项目 | 说明 |
 | --- | --- |
+| [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 |
 | [old-laptop-revival](https://github.com/zseagate/old-laptop-revival) | 2009 VAIO 跑现代 Linux + AI 全记录 |
 | [mint-lite](https://github.com/zseagate/mint-lite) | 中文精简 Mint Xfce live ISO 构建流水线 |
 | [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) | Linux Mint 随身 U 盘（持久化 + 中文 + 常用工具） |
