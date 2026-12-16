@@ -173,8 +173,9 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-15 19:16 UTC
+> 最后更新：2026-12-16 05:09 UTC
 
+- [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
 - [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) 🆕 — 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 · 2026-12-05
 - [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) 🆕 — IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox4.1+ 直播 txt，定期更新 · 2026-12-05
 - [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) 🆕 — 360T7路由器Mesh回程改造记录 · 2026-12-05
@@ -209,12 +210,6 @@
 
 <!-- AUTO-SYNC:END -->
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 |
-| [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) | IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox4.1+ 直播 txt，定期更新 |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -227,6 +222,7 @@
 | [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) | Android 4.4 老盒子 IPTV/TVBox 兼容方案：本地直播绕开旧 TLS + MacCMS 点播，含脚本与排障（不含节目源） |
 | [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) | 台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断 |
 | [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) | 高配安卓盒子(Android 7+/9) IPTV 一键方案：TiviMate 直播 + TVBox 点播(MacCMS)，定时刷新 |
+| [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) | IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新 |
 | [fcitx5-custom-phrase](https://github.com/zseagate/fcitx5-custom-phrase) | fcitx5 自定义词组脚本（附踩坑） |
 | [linux-system-health-check](https://github.com/zseagate/linux-system-health-check) | Linux 系统状态自检脚本 |
 | [fnos-optimize](https://github.com/zseagate/fnos-optimize) | 飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案 |
@@ -244,6 +240,7 @@
 | [360t7-mesh](https://github.com/zseagate/360t7-mesh) | 两台 360T7 组 Mesh 无线回程 + mihomo TUN 透明代理 |
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
 | [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | 360T7 路由器 Mesh 回程从 2.4G 改 5G 的改造记录（排查+文档同步） |
+| [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档 |
 
 ### 🪟 Windows / WSL2 与工具
 | 项目 | 说明 |
@@ -262,6 +259,7 @@
 | [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) | 蝉知 CMS → Joomla 5 迁移工具链 |
 | [new-api-gateway](https://github.com/zseagate/new-api-gateway) | 本地 new-api 网关：聚合 Numes/OpenRouter/Groq 免费额度供 OpenCode 使用 |
 | [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本 |
+| [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) | Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型 |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |

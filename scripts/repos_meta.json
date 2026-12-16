@@ -14,6 +14,7 @@
         "iptv-tvbox-lowend-android",
         "teclast-p80x-optimization",
         "iptv-tvbox-highend-android",
+        "iptv-live-auto-fetch",
         "fcitx5-custom-phrase",
         "linux-system-health-check",
         "fnos-optimize"
@@ -32,7 +33,8 @@
       "repos": [
         "360t7-mesh",
         "bookmark-sync-notes",
-        "360t7-mesh-5g-backhaul"
+        "360t7-mesh-5g-backhaul",
+        "360t7-bleachwrt-upgrade"
       ]
     },
     {
@@ -52,7 +54,8 @@
         "ai-video-lab",
         "chanzhi-to-joomla",
         "new-api-gateway",
-        "teleai-opencode-config"
+        "teleai-opencode-config",
+        "runcomputer-opencode-config"
       ]
     },
     {
@@ -91,6 +94,9 @@
     "360t7-mesh-5g-backhaul": "360T7 路由器 Mesh 回程从 2.4G 改 5G 的改造记录（排查+文档同步）",
     "teleai-opencode-config": "把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本",
     "new-api-gateway": "本地 new-api 网关：聚合 Numes/OpenRouter/Groq 免费额度供 OpenCode 使用",
-    "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案"
+    "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案",
+    "runcomputer-opencode-config": "Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型",
+    "360t7-bleachwrt-upgrade": "360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档",
+    "iptv-live-auto-fetch": "IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新"
   }
 }
