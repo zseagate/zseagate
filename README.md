@@ -18,7 +18,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-16 09:51 UTC
+> 最后更新：2026-12-16 11:35 UTC
 
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
@@ -40,10 +40,12 @@
 - [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) — Edge / Firefox 书签双向增量合并：脚本 + 踩坑复盘 · 2026-11-01
 - [dsh-shell-0xC0000135-fix](https://github.com/zseagate/dsh-shell-0xC0000135-fix) — 修复 DSH 无头 shell：pwsh 与 python 退出码 0xC0000135（STATUS_DLL_NOT_FOUND）排障全记录与 PATH 修复脚本 · 2026-10-30
 - [ai-video-lab](https://github.com/zseagate/ai-video-lab) — 本地优先的 AI 视频生产实验室 + 开源课程工具包：剧本 → 分镜 → 配音配乐 → 合成 → 质检 的可复现流水线，自带管理台，支持十层提示词与跨镜头一致性锚点，引擎可插拔（本地 Wan / 云… · 2026-10-29
+- [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) — 一键配置 yt-dlp：免引号下载 YouTube、自动导出浏览器 Cookie、定时刷新与自动更新，默认下载高清 MP4 · 2026-10-28
 - [360t7-mesh](https://github.com/zseagate/360t7-mesh) — 两台 360T7 组 802.11s Mesh 无线回程 + 同 SSID 无缝漫游的实战记录（含 frequency=5745.0 浮点坑）；进阶部分用 mihomo（Clash.Meta）TUN… · 2026-10-27
 - [green-future-ventoy-usb](https://github.com/zseagate/green-future-ventoy-usb) — Ventoy 启动 U 盘制作模板：架构、中文菜单与操作说明 · 2026-10-22
 - [jmgo-p2-slim](https://github.com/zseagate/jmgo-p2-slim) — 坚果 JmGO P2 (Android 4.4.4) 投影仪精简实战：只禁用不卸载、存储审计、TVBox 直播源配置，全程可恢复 · 2026-10-22
 - [mint-lite](https://github.com/zseagate/mint-lite) — 中文精简 Linux Mint Xfce live ISO 构建流水线（rootless，22.3 64 位 + 19.3 32 位） · 2026-10-19
+- [hypnotix](https://github.com/zseagate/hypnotix) — Hypnotix TV setup, curated verified news playlist and libmpv playback tooling · 2026-10-11
 - [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) — 蝉知 CMS (ZSITE 8.x) 到 Joomla 5 的迁移工具链：ETL、多栏目补副本、增量追平、模板 1:1 校验 · 2026-10-02
 - [fcitx5-custom-phrase](https://github.com/zseagate/fcitx5-custom-phrase) — 给 fcitx5 拼音 / 五笔拼音用户词库添加自定义词组的脚本（附采坑记录） · 2026-09-29
 - [linux-system-health-check](https://github.com/zseagate/linux-system-health-check) — Linux 系统状态自检脚本 · 2026-08-18
@@ -60,6 +62,11 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
+### 🆕 新仓库（待归类）
+| 项目 | 说明 |
+|---|---|
+| [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) | 一键配置 yt-dlp：免引号下载 YouTube、自动导出浏览器 Cookie、定时刷新与自动更新，默认下载高清 MP4 |
+
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -69,6 +76,7 @@
 | [sys_init](https://github.com/zseagate/sys_init) | Debian 系装机后一站式初始化脚本 |
 | [jmgo-p2-slim](https://github.com/zseagate/jmgo-p2-slim) | 坚果 P2 投影仪精简：只禁用不卸载，全程可恢复 |
 | [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) | 运营商机顶盒 debloat + IPTV |
+| [hypnotix](https://github.com/zseagate/hypnotix) | Hypnotix TV 配置与订阅源整理 |
 | [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) | Android 4.4 老盒子 IPTV/TVBox 兼容方案：本地直播绕开旧 TLS + MacCMS 点播，含脚本与排障（不含节目源） |
 | [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) | 台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断 |
 | [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) | 高配安卓盒子(Android 7+/9) IPTV 一键方案：TiviMate 直播 + TVBox 点播(MacCMS)，定时刷新 |
