@@ -18,8 +18,9 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-16 09:11 UTC
+> 最后更新：2026-12-16 09:51 UTC
 
+- [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
 - [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
 - [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) 🆕 — 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 · 2026-12-05
@@ -30,7 +31,7 @@
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
 - [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) 🆕 — 高配安卓机顶盒(Android 7+/9, 如创维 E900V22C) IPTV 一键方案: TiviMate 直播(盒内本地列表+分组规则) + TVBox4.1+ 点播(MacCMS 源), 定… · 2026-11-24
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
-- [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，仅 Numes 需配置块）+ 网关聚合两种路线，一键 setup.sh · 2026-11-21
+- [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
 - [usb-bench](https://github.com/zseagate/usb-bench) — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
@@ -106,10 +107,11 @@
 |---|---|
 | [ai-video-lab](https://github.com/zseagate/ai-video-lab) | 本地 AI 视频流水线 + 开放课程套件 |
 | [chanzhi-to-joomla](https://github.com/zseagate/chanzhi-to-joomla) | 蝉知 CMS → Joomla 5 迁移工具链 |
-| [new-api-gateway](https://github.com/zseagate/new-api-gateway) | 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，仅 Numes 需配置块）+ 网关聚合两种路线，一键 setup.sh |
+| [new-api-gateway](https://github.com/zseagate/new-api-gateway) | 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 |
 | [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key） |
 | [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) | Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型 |
 | [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) | 七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并 |
+| [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) | Numes 免费档接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |

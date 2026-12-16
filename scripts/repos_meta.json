@@ -56,7 +56,8 @@
         "new-api-gateway",
         "teleai-opencode-config",
         "runcomputer-opencode-config",
-        "qiniu-opencode-config"
+        "qiniu-opencode-config",
+        "numes-opencode-config"
       ]
     },
     {
@@ -94,11 +95,12 @@
     "reloc-ios-sideload-setup": "Reloc iOS 虚拟定位侧载折腾实录 + 避坑清单 + 本地更新平台脚本",
     "360t7-mesh-5g-backhaul": "360T7 路由器 Mesh 回程从 2.4G 改 5G 的改造记录（排查+文档同步）",
     "teleai-opencode-config": "TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key）",
-    "new-api-gateway": "免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，仅 Numes 需配置块）+ 网关聚合两种路线，一键 setup.sh",
+    "new-api-gateway": "免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线",
     "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案",
     "runcomputer-opencode-config": "Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型",
     "360t7-bleachwrt-upgrade": "360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档",
     "iptv-live-auto-fetch": "IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新",
-    "qiniu-opencode-config": "七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并"
+    "qiniu-opencode-config": "七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并",
+    "numes-opencode-config": "Numes 免费档接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key）"
   }
 }
