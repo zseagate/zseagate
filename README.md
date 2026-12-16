@@ -18,8 +18,9 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-16 06:17 UTC
+> 最后更新：2026-12-16 07:53 UTC
 
+- [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
 - [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
 - [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) 🆕 — 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 · 2026-12-05
 - [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) 🆕 — IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox4.1+ 直播 txt，定期更新 · 2026-12-05
@@ -108,6 +109,7 @@
 | [new-api-gateway](https://github.com/zseagate/new-api-gateway) | 本地 new-api 网关：聚合 Numes/OpenRouter/Groq 免费额度供 OpenCode 使用 |
 | [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) | 把中国电信天翼AI星辰大模型接入 OpenCode 的配置文档与一键脚本 |
 | [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) | Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型 |
+| [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) | 七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并 |
 
 ### 📱 iOS 与移动侧载
 | 项目 | 说明 |
