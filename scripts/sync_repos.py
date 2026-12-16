@@ -159,11 +159,33 @@ def build_index_block(repos, meta):
     return "\n".join(lines) + "\n"
 
 
-def replace_marker(text, start, end, block):
+def legacy_replace(text, heading, block, keep_heading):
+    """标记被误删时：按二级标题定位旧段落并整段替换，避免追加出重复段落。
+    keep_heading=True 保留原标题行（生成块不含标题）；False 用 block 自带的标题整段替换。"""
+    idx = text.find(heading)
+    if idx == -1 or (idx > 0 and text[idx - 1] != "\n"):
+        return None
+    rest = text[idx + len(heading):]
+    m = re.search(r"^## ", rest, re.M)
+    end = idx + len(heading) + (m.start() if m else len(rest))
+    tail = text[end:]
+    if keep_heading:
+        replacement = heading + "\n\n" + block.rstrip("\n") + "\n\n"
+    else:
+        replacement = block.rstrip("\n") + "\n\n"
+    return text[:idx] + replacement + tail
+
+
+def replace_marker(text, start, end, block, legacy=None):
     block = block.rstrip("\n")
     if start in text and end in text:
         pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
         return pattern.sub(lambda m: block, text, count=1)
+    if legacy:
+        out = legacy_replace(text, legacy[0], block, legacy[1])
+        if out is not None:
+            print(f"marker missing; replaced legacy section: {legacy[0]}", file=sys.stderr)
+            return out
     # 没有标记段时追加到文件末尾（首次运行）
     sep = "" if text.endswith("\n") else "\n"
     return text + sep + block
@@ -179,9 +201,11 @@ def main():
     else:
         print("repos_meta.json missing; index block left unchanged", file=sys.stderr)
 
-    updated = replace_marker(readme, START, END, build_block(repos, meta.get("descriptions")))
+    updated = replace_marker(readme, START, END, build_block(repos, meta.get("descriptions")),
+                             legacy=("## 🆕 仓库列表（自动同步）", False))
     if meta:
-        updated = replace_marker(updated, INDEX_START, INDEX_END, build_index_block(repos, meta))
+        updated = replace_marker(updated, INDEX_START, INDEX_END, build_index_block(repos, meta),
+                                 legacy=("## 📂 项目索引", True))
 
     if updated != readme:
         README.write_text(updated, encoding="utf-8")
