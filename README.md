@@ -18,7 +18,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-16 11:35 UTC
+> 最后更新：2026-12-17 05:29 UTC
 
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
@@ -33,6 +33,7 @@
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
+- [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) 🆕 — TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） · 2026-11-19
 - [usb-bench](https://github.com/zseagate/usb-bench) — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
 - [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) — 把 Linux Mint 22.3 完整安装到 U 盘：分区、GRUB、中文输入法、OpenCode、Remmina、星火商店与踩坑记录 · 2026-11-02
@@ -65,6 +66,7 @@
 ### 🆕 新仓库（待归类）
 | 项目 | 说明 |
 |---|---|
+| [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) | TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） |
 | [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) | 一键配置 yt-dlp：免引号下载 YouTube、自动导出浏览器 Cookie、定时刷新与自动更新，默认下载高清 MP4 |
 
 ### 🖥️ 旧物改造 / 系统精简
