@@ -18,7 +18,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-17 05:29 UTC
+> 最后更新：2026-12-18 04:55 UTC
 
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
