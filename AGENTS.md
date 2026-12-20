@@ -9,4 +9,5 @@
   - 无 → 完成。
 - **仓库改名时**（如 free-api-gateway → new-api-gateway）：脚本找不到旧名会落入"新仓库待归类"，需在 repos_meta.json 里改名 + 归类；
 - **推送冲突**（Actions 自动提交抢先）：`git pull --rebase` → 若 Actions 版本已含同步结果则 `git rebase --skip`，否则解决冲突后重跑脚本；
+- **归档仓库**（GitHub 上 archived=true）会被脚本自动跳过，不出现在仓库列表和项目索引里；归档前在 repos_meta.json 里一并删掉它的 categories/descriptions 条目即可（不删也不会报错，只是留垃圾）；
 - 提交用 `-c user.name=zseagate -c user.email=zseagate@users.noreply.github.com`。

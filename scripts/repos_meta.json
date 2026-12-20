@@ -40,7 +40,6 @@
       "repos": [
         "360t7",
         "bookmark-sync-notes",
-        "360t7-mesh-5g-backhaul",
         "360t7-bleachwrt-upgrade"
       ]
     },
@@ -99,7 +98,6 @@
     "ai-video-lab": "本地 AI 视频流水线 + 开放课程套件",
     "chanzhi-to-joomla": "蝉知 CMS → Joomla 5 迁移工具链",
     "reloc-ios-sideload-setup": "Reloc iOS 虚拟定位侧载折腾实录 + 避坑清单 + 本地更新平台脚本",
-    "360t7-mesh-5g-backhaul": "（已归档）2.4G→5G Mesh 回程改造记录，已并入 360t7 的 §1.1",
     "teleai-opencode-config": "TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key）",
     "new-api-gateway": "免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线",
     "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案",

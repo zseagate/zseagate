@@ -18,14 +18,13 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-20 16:19 UTC
+> 最后更新：2026-12-20 16:21 UTC
 
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
 - [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
 - [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) 🆕 — 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 · 2026-12-05
 - [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) 🆕 — IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox4.1+ 直播 txt，定期更新 · 2026-12-05
-- [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) 🆕 — （已归档）360T7 Mesh 回程 2.4G→5G 改造记录，内容已并入 zseagate/360t7 的 §1.1 · 2026-12-05
 - [teleai-opencode-config](https://github.com/zseagate/teleai-opencode-config) 🆕 — TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-02
 - [reloc-ios-sideload-setup](https://github.com/zseagate/reloc-ios-sideload-setup) 🆕 — Reloc iOS 虚拟定位侧载折腾实录：iloader/SideStore + 本地更新平台（AltStore 兼容源） · 2026-11-30
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
@@ -99,7 +98,6 @@
 |---|---|
 | [360t7](https://github.com/zseagate/360t7) | 360T7 单机优化：固件/升级 + mihomo TUN 代理与去广告 + BBR（含双机 Mesh 回程存档） |
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
-| [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | （已归档）2.4G→5G Mesh 回程改造记录，已并入 360t7 的 §1.1 |
 | [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档 |
 
 ### 🪟 Windows / WSL2 与工具

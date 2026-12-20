@@ -11,6 +11,8 @@
                                       scripts/repos_meta.json（手工维护），
                                       未归类仓库自动进「🆕 新仓库（待归类）」段。
 
+已归档（archived）的仓库一律跳过，不出现在上述两段里（见 main()）。
+
 仅当内容变化时才写回 README.md（避免产生空提交）。
 """
 import os
@@ -193,6 +195,13 @@ def replace_marker(text, start, end, block, legacy=None):
 
 def main():
     repos = fetch_repos()
+    # 已归档（archived）的仓库视为不再维护：列表和索引里都不出现。
+    # 归档前应在 repos_meta.json 里把它从 categories/descriptions 移出，或让它留在
+    # categories 里也行——build_index_block 会跳过 by_name 里没有的名字。
+    archived = sorted(r["name"] for r in repos if r.get("archived"))
+    if archived:
+        print("skipped archived: " + ", ".join(archived), file=sys.stderr)
+        repos = [r for r in repos if not r.get("archived")]
     readme = README.read_text(encoding="utf-8") if README.exists() else ""
 
     meta = {}
