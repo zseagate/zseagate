@@ -18,7 +18,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-20 04:37 UTC
+> 最后更新：2026-12-20 16:14 UTC
 
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
@@ -33,7 +33,7 @@
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
-- [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) 🆕 — TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） · 2026-11-19
+- [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) — TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） · 2026-11-19
 - [usb-bench](https://github.com/zseagate/usb-bench) — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
 - [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) — 把 Linux Mint 22.3 完整安装到 U 盘：分区、GRUB、中文输入法、OpenCode、Remmina、星火商店与踩坑记录 · 2026-11-02
@@ -42,7 +42,7 @@
 - [dsh-shell-0xC0000135-fix](https://github.com/zseagate/dsh-shell-0xC0000135-fix) — 修复 DSH 无头 shell：pwsh 与 python 退出码 0xC0000135（STATUS_DLL_NOT_FOUND）排障全记录与 PATH 修复脚本 · 2026-10-30
 - [ai-video-lab](https://github.com/zseagate/ai-video-lab) — 本地优先的 AI 视频生产实验室 + 开源课程工具包：剧本 → 分镜 → 配音配乐 → 合成 → 质检 的可复现流水线，自带管理台，支持十层提示词与跨镜头一致性锚点，引擎可插拔（本地 Wan / 云… · 2026-10-29
 - [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) — 一键配置 yt-dlp：免引号下载 YouTube、自动导出浏览器 Cookie、定时刷新与自动更新，默认下载高清 MP4 · 2026-10-28
-- [360t7-mesh](https://github.com/zseagate/360t7-mesh) — 两台 360T7 组 802.11s Mesh 无线回程 + 同 SSID 无缝漫游的实战记录（含 frequency=5745.0 浮点坑）；进阶部分用 mihomo（Clash.Meta）TUN… · 2026-10-27
+- [360t7](https://github.com/zseagate/360t7) — 360T7（MediaTek Filogic MT7981）单机优化实战：OpenWrt/bleachwrt 固件与升级流程、mihomo TUN 透明代理 + anti-AD 去广告 + 中文订阅… · 2026-10-27
 - [green-future-ventoy-usb](https://github.com/zseagate/green-future-ventoy-usb) — Ventoy 启动 U 盘制作模板：架构、中文菜单与操作说明 · 2026-10-22
 - [jmgo-p2-slim](https://github.com/zseagate/jmgo-p2-slim) — 坚果 JmGO P2 (Android 4.4.4) 投影仪精简实战：只禁用不卸载、存储审计、TVBox 直播源配置，全程可恢复 · 2026-10-22
 - [mint-lite](https://github.com/zseagate/mint-lite) — 中文精简 Linux Mint Xfce live ISO 构建流水线（rootless，22.3 64 位 + 19.3 32 位） · 2026-10-19
@@ -63,12 +63,6 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) | TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） |
-| [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) | 一键配置 yt-dlp：免引号下载 YouTube、自动导出浏览器 Cookie、定时刷新与自动更新，默认下载高清 MP4 |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -83,6 +77,7 @@
 | [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) | 台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断 |
 | [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) | 高配安卓盒子(Android 7+/9) IPTV 一键方案：TiviMate 直播 + TVBox 点播(MacCMS)，定时刷新 |
 | [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) | IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新 |
+| [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) | TiviMate 播放器 + IPTV 节目源：合并/过滤/校验/录播检测，含 Android 4.4 老盒子方案 |
 | [fcitx5-custom-phrase](https://github.com/zseagate/fcitx5-custom-phrase) | fcitx5 自定义词组脚本（附踩坑） |
 | [linux-system-health-check](https://github.com/zseagate/linux-system-health-check) | Linux 系统状态自检脚本 |
 | [fnos-optimize](https://github.com/zseagate/fnos-optimize) | 飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案 |
@@ -97,7 +92,7 @@
 ### 🌐 网络与路由
 | 项目 | 说明 |
 |---|---|
-| [360t7-mesh](https://github.com/zseagate/360t7-mesh) | 两台 360T7 组 Mesh 无线回程 + mihomo TUN 透明代理 |
+| [360t7](https://github.com/zseagate/360t7) | 360T7 单机优化：固件/升级 + mihomo TUN 代理与去广告 + BBR（含双机 Mesh 回程存档） |
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
 | [360t7-mesh-5g-backhaul](https://github.com/zseagate/360t7-mesh-5g-backhaul) | 360T7 路由器 Mesh 回程从 2.4G 改 5G 的改造记录（排查+文档同步） |
 | [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档 |
@@ -111,6 +106,7 @@
 | [SilverFox-Scanner](https://github.com/zseagate/SilverFox-Scanner) | 银狐木马跨平台排查工具 |
 | [python_env_trae](https://github.com/zseagate/python_env_trae) | Trae IDE + JupyterLab Python 环境搭建 |
 | [dsh-shell-0xC0000135-fix](https://github.com/zseagate/dsh-shell-0xC0000135-fix) | 0xC0000135 DLL 加载失败排障全记录 |
+| [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) | yt-dlp 一键配置：免引号下载、自动导出 Cookie、定时刷新与自动更新，默认高清 MP4 |
 
 ### 🤖 AI 与网站工程
 | 项目 | 说明 |
