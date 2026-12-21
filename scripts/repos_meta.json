@@ -1,113 +1,117 @@
 {
-  "new_category_title": "🆕 新仓库（待归类）",
-  "categories": [
-    {
-      "title": "🖥️ 旧物改造 / 系统精简",
-      "repos": [
-        "old-laptop-revival",
-        "mint-lite",
-        "mint-usb-portable",
-        "sys_init",
-        "jmgo-p2-slim",
-        "unt413a-tv-optimization",
-        "teclast-p80x-optimization",
-        "fcitx5-custom-phrase",
-        "linux-system-health-check",
-        "fnos-optimize"
-      ]
-    },
-    {
-      "title": "📺 IPTV 与影音",
-      "repos": [
-        "iptv-tvbox-lowend-android",
-        "iptv-tvbox-highend-android",
-        "iptv-live-auto-fetch",
-        "iptv-tivimate",
-        "hypnotix",
-        "yt-dlp-setup"
-      ]
-    },
-    {
-      "title": "💾 装机与 U 盘",
-      "repos": [
-        "green-future-ventoy-usb",
-        "usb-bench",
-        "disk-cleanup"
-      ]
-    },
-    {
-      "title": "🌐 网络与路由",
-      "repos": [
-        "360t7",
-        "bookmark-sync-notes",
-        "360t7-bleachwrt-upgrade"
-      ]
-    },
-    {
-      "title": "🪟 Windows / WSL2 与工具",
-      "repos": [
-        "wls2-setup-guide-for-windows",
-        "wsl2-jupyter-installer",
-        "excel-image-cleaner",
-        "SilverFox-Scanner",
-        "python_env_trae",
-        "dsh-shell-0xC0000135-fix"
-      ]
-    },
-    {
-      "title": "🤖 AI 与网站工程",
-      "repos": [
-        "ai-video-lab",
-        "chanzhi-to-joomla",
-        "new-api-gateway",
-        "teleai-opencode-config",
-        "runcomputer-opencode-config",
-        "qiniu-opencode-config",
-        "numes-opencode-config"
-      ]
-    },
-    {
-      "title": "📱 iOS 与移动侧载",
-      "repos": [
-        "reloc-ios-sideload-setup"
-      ]
-    }
-  ],
-  "descriptions": {
-    "old-laptop-revival": "2009 VAIO 跑现代 Linux + AI 全记录",
-    "mint-lite": "中文精简 Mint Xfce live ISO 构建流水线",
-    "mint-usb-portable": "Linux Mint 随身 U 盘（持久化 + 中文 + 常用工具）",
-    "sys_init": "Debian 系装机后一站式初始化脚本",
-    "jmgo-p2-slim": "坚果 P2 投影仪精简：只禁用不卸载，全程可恢复",
-    "unt413a-tv-optimization": "运营商机顶盒 debloat + IPTV",
-    "hypnotix": "Hypnotix TV 配置与订阅源整理",
-    "iptv-tvbox-lowend-android": "Android 4.4 老盒子 IPTV/TVBox 兼容方案：本地直播绕开旧 TLS + MacCMS 点播，含脚本与排障（不含节目源）",
-    "teclast-p80x-optimization": "台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断",
-    "iptv-tvbox-highend-android": "高配安卓盒子(Android 7+/9) IPTV 一键方案：TiviMate 直播 + TVBox 点播(MacCMS)，定时刷新",
-    "fcitx5-custom-phrase": "fcitx5 自定义词组脚本（附踩坑）",
-    "linux-system-health-check": "Linux 系统状态自检脚本",
-    "green-future-ventoy-usb": "Ventoy 启动 U 盘模板：架构、中文菜单、校验脚本",
-    "usb-bench": "U 盘性能实测（fio）与便携 Linux 基准",
-    "bookmark-sync-notes": "浏览器书签双向增量合并脚本",
-    "wls2-setup-guide-for-windows": "WSL2 一站式安装管理工具箱",
-    "wsl2-jupyter-installer": "WSL2 下一键装 Jupyter 全栈",
-    "excel-image-cleaner": "DISPIMG 图片公式批量清理（Go，离线）",
-    "SilverFox-Scanner": "银狐木马跨平台排查工具",
-    "python_env_trae": "Trae IDE + JupyterLab Python 环境搭建",
-    "dsh-shell-0xC0000135-fix": "0xC0000135 DLL 加载失败排障全记录",
-    "ai-video-lab": "本地 AI 视频流水线 + 开放课程套件",
-    "chanzhi-to-joomla": "蝉知 CMS → Joomla 5 迁移工具链",
-    "reloc-ios-sideload-setup": "Reloc iOS 虚拟定位侧载折腾实录 + 避坑清单 + 本地更新平台脚本",
-    "teleai-opencode-config": "TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key）",
-    "new-api-gateway": "免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线",
-    "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案",
-    "runcomputer-opencode-config": "Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型",
-    "360t7-bleachwrt-upgrade": "360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档",
-    "iptv-live-auto-fetch": "IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新",
-    "qiniu-opencode-config": "七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并",
-    "numes-opencode-config": "Numes 免费档接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key）",
-    "360t7": "360T7 单机优化：固件/升级 + mihomo TUN 代理与去广告 + BBR（含双机 Mesh 回程存档）",
-    "iptv-tivimate": "TiviMate 播放器 + IPTV 节目源：合并/过滤/校验/录播检测，含 Android 4.4 老盒子方案",
-    "yt-dlp-setup": "yt-dlp 一键配置：免引号下载、自动导出 Cookie、定时刷新与自动更新，默认高清 MP4"
+ "new_category_title": "🆕 新仓库（待归类）",
+ "categories": [
+  {
+   "title": "🖥️ 旧物改造 / 系统精简",
+   "repos": [
+    "old-laptop-revival",
+    "mint-lite",
+    "mint-usb-portable",
+    "sys_init",
+    "jmgo-p2-slim",
+    "unt413a-tv-optimization",
+    "teclast-p80x-optimization",
+    "fcitx5-custom-phrase",
+    "linux-system-health-check",
+    "fnos-optimize"
+   ]
+  },
+  {
+   "title": "📺 IPTV 与影音",
+   "repos": [
+    "iptv-tvbox-lowend-android",
+    "iptv-tvbox-highend-android",
+    "iptv-live-auto-fetch",
+    "iptv-tivimate",
+    "hypnotix",
+    "yt-dlp-setup",
+    "wr-23f"
+   ]
+  },
+  {
+   "title": "💾 装机与 U 盘",
+   "repos": [
+    "green-future-ventoy-usb",
+    "usb-bench",
+    "disk-cleanup"
+   ]
+  },
+  {
+   "title": "🌐 网络与路由",
+   "repos": [
+    "360t7",
+    "bookmark-sync-notes",
+    "360t7-bleachwrt-upgrade"
+   ]
+  },
+  {
+   "title": "🪟 Windows / WSL2 与工具",
+   "repos": [
+    "wls2-setup-guide-for-windows",
+    "wsl2-jupyter-installer",
+    "excel-image-cleaner",
+    "SilverFox-Scanner",
+    "python_env_trae",
+    "dsh-shell-0xC0000135-fix",
+    "aria2-dl"
+   ]
+  },
+  {
+   "title": "🤖 AI 与网站工程",
+   "repos": [
+    "ai-video-lab",
+    "chanzhi-to-joomla",
+    "new-api-gateway",
+    "teleai-opencode-config",
+    "runcomputer-opencode-config",
+    "qiniu-opencode-config",
+    "numes-opencode-config"
+   ]
+  },
+  {
+   "title": "📱 iOS 与移动侧载",
+   "repos": [
+    "reloc-ios-sideload-setup"
+   ]
   }
+ ],
+ "descriptions": {
+  "old-laptop-revival": "2009 VAIO 跑现代 Linux + AI 全记录",
+  "mint-lite": "中文精简 Mint Xfce live ISO 构建流水线",
+  "mint-usb-portable": "Linux Mint 随身 U 盘（持久化 + 中文 + 常用工具）",
+  "sys_init": "Debian 系装机后一站式初始化脚本",
+  "jmgo-p2-slim": "坚果 P2 投影仪精简：只禁用不卸载，全程可恢复",
+  "unt413a-tv-optimization": "运营商机顶盒 debloat + IPTV",
+  "hypnotix": "Hypnotix TV 配置与订阅源整理",
+  "iptv-tvbox-lowend-android": "Android 4.4 老盒子 IPTV/TVBox 兼容方案：本地直播绕开旧 TLS + MacCMS 点播，含脚本与排障（不含节目源）",
+  "teclast-p80x-optimization": "台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断",
+  "iptv-tvbox-highend-android": "高配安卓盒子(Android 7+/9) IPTV 一键方案：TiviMate 直播 + TVBox 点播(MacCMS)，定时刷新",
+  "fcitx5-custom-phrase": "fcitx5 自定义词组脚本（附踩坑）",
+  "linux-system-health-check": "Linux 系统状态自检脚本",
+  "green-future-ventoy-usb": "Ventoy 启动 U 盘模板：架构、中文菜单、校验脚本",
+  "usb-bench": "U 盘性能实测（fio）与便携 Linux 基准",
+  "bookmark-sync-notes": "浏览器书签双向增量合并脚本",
+  "wls2-setup-guide-for-windows": "WSL2 一站式安装管理工具箱",
+  "wsl2-jupyter-installer": "WSL2 下一键装 Jupyter 全栈",
+  "excel-image-cleaner": "DISPIMG 图片公式批量清理（Go，离线）",
+  "SilverFox-Scanner": "银狐木马跨平台排查工具",
+  "python_env_trae": "Trae IDE + JupyterLab Python 环境搭建",
+  "dsh-shell-0xC0000135-fix": "0xC0000135 DLL 加载失败排障全记录",
+  "ai-video-lab": "本地 AI 视频流水线 + 开放课程套件",
+  "chanzhi-to-joomla": "蝉知 CMS → Joomla 5 迁移工具链",
+  "reloc-ios-sideload-setup": "Reloc iOS 虚拟定位侧载折腾实录 + 避坑清单 + 本地更新平台脚本",
+  "teleai-opencode-config": "TeleAI 星辰大模型接入 OpenCode：单个 teleai provider，/connect 选「TeleAI 星辰」粘贴 Key，一键 setup.sh（幂等，无真实Key）",
+  "new-api-gateway": "免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线",
+  "fnos-optimize": "飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案",
+  "runcomputer-opencode-config": "Runcomputer (runcomputer.id) 接入 OpenCode 的配置与一键脚本：手动 Key 模式 + 76 个模型",
+  "360t7-bleachwrt-upgrade": "360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档",
+  "iptv-live-auto-fetch": "IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox 列表，定期更新",
+  "qiniu-opencode-config": "七牛云 Qiniu Conatus Free 接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh，幂等合并",
+  "numes-opencode-config": "Numes 免费档接入 OpenCode 配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key）",
+  "360t7": "360T7 单机优化：固件/升级 + mihomo TUN 代理与去广告 + BBR（含双机 Mesh 回程存档）",
+  "iptv-tivimate": "TiviMate 播放器 + IPTV 节目源：合并/过滤/校验/录播检测，含 Android 4.4 老盒子方案",
+  "yt-dlp-setup": "yt-dlp 一键配置：免引号下载、自动导出 Cookie、定时刷新与自动更新，默认高清 MP4",
+  "wr-23f": "WR-23F 网络收音机收藏工坊：6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选 → 实测探活 → 按「地区+拼音」排序 → 一键写入 Skytune 固件收藏（ESP32，150 条）",
+  "aria2-dl": "`dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent）"
+ }
 }

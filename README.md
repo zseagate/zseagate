@@ -18,7 +18,7 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-21 18:29 UTC
+> 最后更新：2026-12-21 18:54 UTC
 
 - [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
 - [aria2-dl](https://github.com/zseagate/aria2-dl) 🆕 — dl: 基于 aria2c 的高速多线程下载命令行封装 · 2026-12-21
@@ -64,12 +64,6 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [wr-23f](https://github.com/zseagate/wr-23f) | WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） |
-| [aria2-dl](https://github.com/zseagate/aria2-dl) | dl: 基于 aria2c 的高速多线程下载命令行封装 |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -93,6 +87,7 @@
 | [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) | TiviMate 播放器 + IPTV 节目源：合并/过滤/校验/录播检测，含 Android 4.4 老盒子方案 |
 | [hypnotix](https://github.com/zseagate/hypnotix) | Hypnotix TV 配置与订阅源整理 |
 | [yt-dlp-setup](https://github.com/zseagate/yt-dlp-setup) | yt-dlp 一键配置：免引号下载、自动导出 Cookie、定时刷新与自动更新，默认高清 MP4 |
+| [wr-23f](https://github.com/zseagate/wr-23f) | WR-23F 网络收音机收藏工坊：6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选 → 实测探活 → 按「地区+拼音」排序 → 一键写入 Skytune 固件收藏（ESP32，150 条） |
 
 ### 💾 装机与 U 盘
 | 项目 | 说明 |
@@ -117,6 +112,7 @@
 | [SilverFox-Scanner](https://github.com/zseagate/SilverFox-Scanner) | 银狐木马跨平台排查工具 |
 | [python_env_trae](https://github.com/zseagate/python_env_trae) | Trae IDE + JupyterLab Python 环境搭建 |
 | [dsh-shell-0xC0000135-fix](https://github.com/zseagate/dsh-shell-0xC0000135-fix) | 0xC0000135 DLL 加载失败排障全记录 |
+| [aria2-dl](https://github.com/zseagate/aria2-dl) | `dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent） |
 
 ### 🤖 AI 与网站工程
 | 项目 | 说明 |
