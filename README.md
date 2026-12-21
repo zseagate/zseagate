@@ -18,8 +18,10 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-21 05:03 UTC
+> 最后更新：2026-12-21 18:29 UTC
 
+- [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
+- [aria2-dl](https://github.com/zseagate/aria2-dl) 🆕 — dl: 基于 aria2c 的高速多线程下载命令行封装 · 2026-12-21
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
 - [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
 - [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
@@ -31,7 +33,7 @@
 - [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) 🆕 — 高配安卓机顶盒(Android 7+/9, 如创维 E900V22C) IPTV 一键方案: TiviMate 直播(盒内本地列表+分组规则) + TVBox4.1+ 点播(MacCMS 源), 定… · 2026-11-24
 - [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) 🆕 — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 · 2026-11-21
-- [disk-cleanup](https://github.com/zseagate/disk-cleanup) 🆕 — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
+- [disk-cleanup](https://github.com/zseagate/disk-cleanup) — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
 - [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) — TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） · 2026-11-19
 - [usb-bench](https://github.com/zseagate/usb-bench) — USB drive benchmark for portable Linux boot drives: batch testing, fio-based, JSON/Markdown reports… · 2026-11-03
 - [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) — Debloat and optimize a Unionman/九联 UNT413A (Amlogic S905L3, Android 9) IPTV box: audit, scripts, Cl… · 2026-11-02
@@ -62,6 +64,12 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
+### 🆕 新仓库（待归类）
+| 项目 | 说明 |
+|---|---|
+| [wr-23f](https://github.com/zseagate/wr-23f) | WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） |
+| [aria2-dl](https://github.com/zseagate/aria2-dl) | dl: 基于 aria2c 的高速多线程下载命令行封装 |
+
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -100,17 +108,11 @@
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
 | [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档 |
 
-### 📻 网络收音机
-| 项目 | 说明 |
-|---|---|
-| [wr-23f](https://github.com/zseagate/wr-23f) | WR-23F 网络收音机收藏工坊：6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选 → 实测探活 → 按「地区+拼音」排序 → 一键写入 Skytune 固件收藏（ESP32，150 条） |
-
 ### 🪟 Windows / WSL2 与工具
 | 项目 | 说明 |
 |---|---|
 | [wls2-setup-guide-for-windows](https://github.com/zseagate/wls2-setup-guide-for-windows) | WSL2 一站式安装管理工具箱 |
-| [wsl2-jupyter-installer](https://github.com/zseagate/wls2-jupyter-installer) | WSL2 下一键装 Jupyter 全栈 |
-| [aria2-dl](https://github.com/zseagate/aria2-dl) | `dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent） |
+| [wsl2-jupyter-installer](https://github.com/zseagate/wsl2-jupyter-installer) | WSL2 下一键装 Jupyter 全栈 |
 | [excel-image-cleaner](https://github.com/zseagate/excel-image-cleaner) | DISPIMG 图片公式批量清理（Go，离线） |
 | [SilverFox-Scanner](https://github.com/zseagate/SilverFox-Scanner) | 银狐木马跨平台排查工具 |
 | [python_env_trae](https://github.com/zseagate/python_env_trae) | Trae IDE + JupyterLab Python 环境搭建 |
