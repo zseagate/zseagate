@@ -100,11 +100,17 @@
 | [bookmark-sync-notes](https://github.com/zseagate/bookmark-sync-notes) | 浏览器书签双向增量合并脚本 |
 | [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) | 360T7 从 ImmortalWrt 18.06 升级 bleachwrt 24.10 全记录、踩坑与固件归档 |
 
+### 📻 网络收音机
+| 项目 | 说明 |
+|---|---|
+| [wr-23f](https://github.com/zseagate/wr-23f) | WR-23F 网络收音机收藏工坊：6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选 → 实测探活 → 按「地区+拼音」排序 → 一键写入 Skytune 固件收藏（ESP32，150 条） |
+
 ### 🪟 Windows / WSL2 与工具
 | 项目 | 说明 |
 |---|---|
 | [wls2-setup-guide-for-windows](https://github.com/zseagate/wls2-setup-guide-for-windows) | WSL2 一站式安装管理工具箱 |
-| [wsl2-jupyter-installer](https://github.com/zseagate/wsl2-jupyter-installer) | WSL2 下一键装 Jupyter 全栈 |
+| [wsl2-jupyter-installer](https://github.com/zseagate/wls2-jupyter-installer) | WSL2 下一键装 Jupyter 全栈 |
+| [aria2-dl](https://github.com/zseagate/aria2-dl) | `dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent） |
 | [excel-image-cleaner](https://github.com/zseagate/excel-image-cleaner) | DISPIMG 图片公式批量清理（Go，离线） |
 | [SilverFox-Scanner](https://github.com/zseagate/SilverFox-Scanner) | 银狐木马跨平台排查工具 |
 | [python_env_trae](https://github.com/zseagate/python_env_trae) | Trae IDE + JupyterLab Python 环境搭建 |
