@@ -18,9 +18,9 @@
 ## 🆕 仓库列表（自动同步）
 
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
-> 最后更新：2026-12-23 05:41 UTC
+> 最后更新：2026-12-24 05:44 UTC
 
-- [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南：Windows 自带客户端直连，协议兼容 RDP，端口 3389 · 2026-12-24
+- [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP · 2026-12-23
 - [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
 - [aria2-dl](https://github.com/zseagate/aria2-dl) 🆕 — dl: 基于 aria2c 的高速多线程下载命令行封装 · 2026-12-21
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
@@ -32,7 +32,7 @@
 - [reloc-ios-sideload-setup](https://github.com/zseagate/reloc-ios-sideload-setup) 🆕 — Reloc iOS 虚拟定位侧载折腾实录：iloader/SideStore + 本地更新平台（AltStore 兼容源） · 2026-11-30
 - [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) 🆕 — Teclast P80X (G5K6) tablet optimization & IPTV deployment: live(FongMi file://) + VOD(TVBox4.1+), l… · 2026-11-25
 - [iptv-tvbox-highend-android](https://github.com/zseagate/iptv-tvbox-highend-android) 🆕 — 高配安卓机顶盒(Android 7+/9, 如创维 E900V22C) IPTV 一键方案: TiviMate 直播(盒内本地列表+分组规则) + TVBox4.1+ 点播(MacCMS 源), 定… · 2026-11-24
-- [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) 🆕 — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
+- [iptv-tvbox-lowend-android](https://github.com/zseagate/iptv-tvbox-lowend-android) — 低版本安卓盒子(Android 4.4/API 19) IPTV 方案: TVBox4.1+ 点播(MacCMS) + TVBox Q版本地文件直播, 系统 TLS/兼容性诊断脚本 · 2026-11-22
 - [new-api-gateway](https://github.com/zseagate/new-api-gateway) — 免费档 AI API 聚合网关（new-api）：OpenCode 直连（官方 provider 用 /connect，Numes 见 numes-opencode-config）+ 网关聚合两种路线 · 2026-11-21
 - [disk-cleanup](https://github.com/zseagate/disk-cleanup) — Weekly cache cleanup + optional cache offload for small /home partitions · 2026-11-20
 - [iptv-tivimate](https://github.com/zseagate/iptv-tivimate) — TiviMate 播放器 + IPTV 节目源（合并/过滤/校验/录播检测） · 2026-11-19
@@ -65,10 +65,10 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🖥️ 远程桌面与运维
+### 🆕 新仓库（待归类）
 | 项目 | 说明 |
 |---|---|
-| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面：Windows 自带 mstsc 直连，端口 3389，Cinnamon/XFCE/GNOME 配置 |
+| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP |
 
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
