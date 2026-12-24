@@ -20,6 +20,7 @@
 > 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
 > 最后更新：2026-12-23 05:41 UTC
 
+- [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南：Windows 自带客户端直连，协议兼容 RDP，端口 3389 · 2026-12-24
 - [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
 - [aria2-dl](https://github.com/zseagate/aria2-dl) 🆕 — dl: 基于 aria2c 的高速多线程下载命令行封装 · 2026-12-21
 - [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
@@ -64,6 +65,11 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
+### 🖥️ 远程桌面与运维
+| 项目 | 说明 |
+|---|---|
+| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面：Windows 自带 mstsc 直连，端口 3389，Cinnamon/XFCE/GNOME 配置 |
+
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
