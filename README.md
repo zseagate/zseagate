@@ -35,9 +35,9 @@
 **有网络、NAS、智能设备或电脑问题？** 联系时请说明设备型号、遇到的现象和所在城市，方便先判断处理方式。
 
 <!-- AUTO-SYNC:START -->
-## 🆕 仓库列表（自动同步）
+## 🆕 仓库列表
 
-> 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = 30 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。
+> 按创建时间倒序排列；**🆕** = 30 天内新建的仓库。每日自动同步已停用（省 Actions 额度），需要刷新时在本地运行 python3 scripts/sync_repos.py。
 > 最后更新：2026-12-25 05:34 UTC
 
 - [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP · 2026-12-23
