@@ -65,11 +65,6 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -77,6 +72,7 @@
 | [mint-lite](https://github.com/zseagate/mint-lite) | 中文精简 Mint Xfce live ISO 构建流水线 |
 | [mint-usb-portable](https://github.com/zseagate/mint-usb-portable) | Linux Mint 随身 U 盘（持久化 + 中文 + 常用工具） |
 | [sys_init](https://github.com/zseagate/sys_init) | Debian 系装机后一站式初始化脚本 |
+| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP |
 | [jmgo-p2-slim](https://github.com/zseagate/jmgo-p2-slim) | 坚果 P2 投影仪精简：只禁用不卸载，全程可恢复 |
 | [unt413a-tv-optimization](https://github.com/zseagate/unt413a-tv-optimization) | 运营商机顶盒 debloat + IPTV |
 | [teclast-p80x-optimization](https://github.com/zseagate/teclast-p80x-optimization) | 台电 P80X 平板优化 + IPTV：本地直播(FongMi) + TVBox 点播 + WiFi 诊断 |
