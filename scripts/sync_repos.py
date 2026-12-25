@@ -91,10 +91,11 @@ def build_block(repos, descriptions=None):
     now = datetime.datetime.now(datetime.timezone.utc)
     lines = [
         START,
-        "## 🆕 仓库列表（自动同步）",
+        "## 🆕 仓库列表",
         "",
-        "> 由 GitHub Actions 按创建时间倒序自动生成，每日更新一次；**🆕** = "
-        f"{NEW_DAYS} 天内新建的仓库。请勿手动编辑本段，改动会被覆盖。",
+        "> 按创建时间倒序排列；**🆕** = "
+        f"{NEW_DAYS} 天内新建的仓库。每日自动同步已停用（省 Actions 额度），"
+        "需要刷新时在本地运行 python3 scripts/sync_repos.py。",
         f"> 最后更新：{now:%Y-%m-%d %H:%M} UTC",
         "",
     ]

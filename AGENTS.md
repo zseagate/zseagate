@@ -3,6 +3,7 @@
 ## sync_repos.py 自动同步
 
 - `scripts/sync_repos.py`：拉 GitHub API → 更新 README.md 的 AUTO-SYNC 段（全部仓库列表）+ INDEX 段（分类索引）；
+- **Actions 每日自动同步已停用**（省额度，workflow 在 GitHub 上为 disabled_manually），改由本地手动跑 `python3 scripts/sync_repos.py` 刷新；分类只认 `repos_meta.json`，直接改 README 会在下次刷新时被覆盖；
 - 元数据 `scripts/repos_meta.json`：手工维护分类（categories）+ 中文描述（descriptions）；
 - **每次跑完 sync_repos.py 后，检查 INDEX 段是否有"🆕 新仓库（待归类）"**：
   - 有 → 判断每个新仓库该归哪个分类，更新 repos_meta.json 的 categories + descriptions，重跑脚本，提交推送；

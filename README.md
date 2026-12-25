@@ -38,13 +38,13 @@
 ## 🆕 仓库列表
 
 > 按创建时间倒序排列；**🆕** = 30 天内新建的仓库。每日自动同步已停用（省 Actions 额度），需要刷新时在本地运行 python3 scripts/sync_repos.py。
-> 最后更新：2026-12-25 05:34 UTC
+> 最后更新：2026-12-25 14:04 UTC
 
 - [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP · 2026-12-23
 - [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
 - [aria2-dl](https://github.com/zseagate/aria2-dl) 🆕 — dl: 基于 aria2c 的高速多线程下载命令行封装 · 2026-12-21
-- [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：手动输入 API Key 直写 settings.apiKey，一键 setup.sh（幂等，无真实Key） · 2026-12-16
-- [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（手动输入 API Key 直写 settings.apiKey，一键 setup.sh） · 2026-12-16
+- [numes-opencode-config](https://github.com/zseagate/numes-opencode-config) 🆕 — Numes 免费档接入 OpenCode 的可复用配置：/connect 或手动 Key，一键 setup.sh（幂等，无真实Key） · 2026-12-16
+- [qiniu-opencode-config](https://github.com/zseagate/qiniu-opencode-config) 🆕 — 七牛云 Qiniu Conatus Free 接入 OpenCode 的可复用配置（/connect 或手动 Key，一键 setup.sh） · 2026-12-16
 - [runcomputer-opencode-config](https://github.com/zseagate/runcomputer-opencode-config) 🆕 — Runcomputer (runcomputer.id) provider for OpenCode — manual API key mode, 76 models, one-command se… · 2026-12-16
 - [360t7-bleachwrt-upgrade](https://github.com/zseagate/360t7-bleachwrt-upgrade) 🆕 — 360T7 从 ImmortalWrt 18.06 升级到 bleachwrt 24.10 的完整记录、踩坑与固件归档 · 2026-12-05
 - [iptv-live-auto-fetch](https://github.com/zseagate/iptv-live-auto-fetch) 🆕 — IPTV 直播源自动获取：提取→探活→去重→过滤→重分类→生成 m3u/TVBox4.1+ 直播 txt，定期更新 · 2026-12-05
@@ -85,11 +85,6 @@
 ## 📂 项目索引
 
 <!-- INDEX:START -->
-### 🆕 新仓库（待归类）
-| 项目 | 说明 |
-|---|---|
-| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP |
-
 ### 🖥️ 旧物改造 / 系统精简
 | 项目 | 说明 |
 |---|---|
@@ -103,6 +98,7 @@
 | [fcitx5-custom-phrase](https://github.com/zseagate/fcitx5-custom-phrase) | fcitx5 自定义词组脚本（附踩坑） |
 | [linux-system-health-check](https://github.com/zseagate/linux-system-health-check) | Linux 系统状态自检脚本 |
 | [fnos-optimize](https://github.com/zseagate/fnos-optimize) | 飞牛 NAS (fnOS) 优化：风扇智能温控、影视库自动化、IPTV 直播源聚合等模块化方案 |
+| [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) | Linux 装 xrdp 远程桌面：Windows 自带「远程桌面连接」直连，RDP 协议，含安装与排障 |
 
 ### 📺 IPTV 与影音
 | 项目 | 说明 |

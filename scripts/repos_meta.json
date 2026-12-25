@@ -13,7 +13,8 @@
     "teclast-p80x-optimization",
     "fcitx5-custom-phrase",
     "linux-system-health-check",
-    "fnos-optimize"
+    "fnos-optimize",
+    "xrdp-remote-desktop"
    ]
   },
   {
@@ -112,6 +113,7 @@
   "iptv-tivimate": "TiviMate 播放器 + IPTV 节目源：合并/过滤/校验/录播检测，含 Android 4.4 老盒子方案",
   "yt-dlp-setup": "yt-dlp 一键配置：免引号下载、自动导出 Cookie、定时刷新与自动更新，默认高清 MP4",
   "wr-23f": "WR-23F 网络收音机收藏工坊：6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选 → 实测探活 → 按「地区+拼音」排序 → 一键写入 Skytune 固件收藏（ESP32，150 条）",
-  "aria2-dl": "`dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent）"
+  "aria2-dl": "`dl`：aria2c 多线程多块下载命令行封装（16 连接、断点续传、磁力/torrent）",
+  "xrdp-remote-desktop": "Linux 装 xrdp 远程桌面：Windows 自带「远程桌面连接」直连，RDP 协议，含安装与排障"
  }
 }
