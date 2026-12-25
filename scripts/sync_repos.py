@@ -94,8 +94,7 @@ def build_block(repos, descriptions=None):
         "## 🆕 仓库列表",
         "",
         "> 按创建时间倒序排列；**🆕** = "
-        f"{NEW_DAYS} 天内新建的仓库。每日自动同步已停用（省 Actions 额度），"
-        "需要刷新时在本地运行 python3 scripts/sync_repos.py。",
+        f"{NEW_DAYS} 天内新建的仓库。需要刷新时在本地运行 python3 scripts/sync_repos.py。",
         f"> 最后更新：{now:%Y-%m-%d %H:%M} UTC",
         "",
     ]

@@ -37,8 +37,8 @@
 <!-- AUTO-SYNC:START -->
 ## 🆕 仓库列表
 
-> 按创建时间倒序排列；**🆕** = 30 天内新建的仓库。每日自动同步已停用（省 Actions 额度），需要刷新时在本地运行 python3 scripts/sync_repos.py。
-> 最后更新：2026-12-25 14:04 UTC
+> 按创建时间倒序排列；**🆕** = 30 天内新建的仓库。需要刷新时在本地运行 python3 scripts/sync_repos.py。
+> 最后更新：2026-12-25 14:06 UTC
 
 - [xrdp-remote-desktop](https://github.com/zseagate/xrdp-remote-desktop) 🆕 — Linux xrdp 远程桌面安装使用指南，Windows 自带客户端直连，协议兼容 RDP · 2026-12-23
 - [wr-23f](https://github.com/zseagate/wr-23f) 🆕 — WR-23F 网络收音机收藏工坊：从 6 个 GitHub 电台源 + COOL Radio 公开订阅抽取候选，实测探活、按地区+拼音排序，一键写入 Skytune 固件收藏（ESP32，150 条） · 2026-12-21
