@@ -1,7 +1,7 @@
 name: Sync repo list to profile README
 on:
-  schedule:
-    - cron: "0 0 * * *"      # 每日 00:00 UTC（北京 08:00）
+  # 每日自动同步已停用（省 Actions 额度）：只能手动触发，
+  # Actions 页面 → 本 workflow → Run workflow，或本地跑 python3 scripts/sync_repos.py。
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
             git config user.name  "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add README.md
-            git commit -m "docs: 自动同步仓库列表"
+            git commit -m "docs: 手动刷新仓库列表"
             git push
           else
             echo "No changes"
